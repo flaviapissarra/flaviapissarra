@@ -1,6 +1,6 @@
 # Flávia Pissarra
 **AI Research · Data Integrity · NLP Evaluation**  
-`Python` · `SQL` · `Trust & Safety` · `Multilingual AI`
+`Python` · `SQL` · `Trust & Safety` · `Cybersecurity` · `Multilingual AI`
 
 [💼 LinkedIn](https://linkedin.com/in/flaviapissarra) • [🌐 Portfolio](https://flaviapissarra.github.io)
 
