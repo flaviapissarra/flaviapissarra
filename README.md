@@ -34,9 +34,3 @@
 Open to research collaborations and roles in **AI safety, data integrity, and multilingual NLP evaluation**.
 
 → Reach out via **LinkedIn DM** for verified inquiries.
-
----
-
-<p align="center">
-  <em>Quiet rigor. Verified data. Trustworthy systems.</em>
-</p>
