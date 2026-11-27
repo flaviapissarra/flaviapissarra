@@ -3,7 +3,7 @@
 **Computational Linguistics · AI Evaluation · Data Integrity · Trust & Safety**  
 `Python` · `SQL` · `C` · `JavaScript` · `Multilingual NLP (PT · EN · ES · ZH)`
 
-[💼 LinkedIn](https://linkedin.com) • [🌐 Portfolio](https://github.io) • [🧪 CTeCL Lab](https://github.io/ctecl/)
+[💼 LinkedIn](https://linkedin.com/in/flaviapissarra) • [🌐 Portfolio](https://flaviapissarra.github.io) • [🧪 CTecL Lab](https://flaviapissarra.github.io/ctecl/)
 
 ---
 
@@ -15,8 +15,8 @@
 ---
 
 ### 🧪 Featured Lab & Projects
-* **[CTeCL — Tech Lab for Linguists](https://github.io/ctecl/):** Open-source laboratory bridging structural linguistics and computer science (`NLP Sentiment Analysis`, `Electoral Misinformation Detector`, `Data Pipelines`).
-* **[Linguistic Phishing Analyser](https://github.io/linguistic-phishing-analyser/):** Privacy-first, 100% client-side tool that detects social engineering and manipulation patterns in text.
+* **[CTeCL — Tech Lab for Linguists](https://flaviapissarra.github.io/ctecl/):** Open-source laboratory bridging structural linguistics and computer science (`NLP Sentiment Analysis`, `Electoral Misinformation Detector`, `Data Pipelines`).
+* **[Linguistic Phishing Analyser](https://flaviapissarra.github.io/linguistic-phishing-analyser/):** Privacy-first, 100% client-side tool that detects social engineering and manipulation patterns in text.
 
 ---
 
@@ -41,4 +41,4 @@
 ### 📬 Contact
 Open to **2027 Trainee / Junior roles** and research collaborations in **NLP, AI Evaluation, Data Integrity, and Trust & Safety**.
 
-→ Reach out via [LinkedIn DM](https://linkedin.com) for verified inquiries.
+→ Reach out via [LinkedIn DM](https://linkedin.com/in/flaviapissarra) for verified inquiries.
