@@ -1,36 +1,44 @@
 # Flávia Pissarra
-**AI Research · Data Integrity · NLP Evaluation**  
-`Python` · `SQL` · `Trust & Safety` · `Cybersecurity` · `Multilingual AI`
 
-[💼 LinkedIn](https://linkedin.com/in/flaviapissarra) • [🌐 Portfolio](https://flaviapissarra.github.io)
+**Computational Linguistics · AI Evaluation · Data Integrity · Trust & Safety**  
+`Python` · `SQL` · `C` · `JavaScript` · `Multilingual NLP (PT · EN · ES · ZH)`
 
----
-
-## 🔍 Focus
-- AI safety evaluation and LLM benchmarking
-- Data integrity, anomaly detection, and pipeline auditing
-- Multilingual NLP: semantic analysis, hallucination detection, adversarial prompt review
-- Secure information handling and risk-aware development
+[💼 LinkedIn](https://linkedin.com) • [🌐 Portfolio](https://github.io) • [🧪 CTeCL Lab](https://github.io/ctecl/)
 
 ---
 
-## 🛠️ Core Stack
-| Area | Tools |
-|------|-------|
-| **Languages** | Python, SQL, JavaScript |
-| **Data & BI** | Power BI, pandas, data auditing |
-| **Security Adjacent** | Access control patterns, anomaly flagging, fraud-prevention logic |
+### 🔍 Focus
+* **AI Evaluation & Alignment:** LLM/SLM benchmarking, hallucination auditing, adversarial prompt review, and gold-standard dataset design.
+* **Computational & Forensic Linguistics:** Cross-lingual semantic analysis, social engineering detection, and electoral misinformation/disinformation auditing.
+* **Data Integrity & Trust & Safety:** Anomaly detection, pipeline auditing, fraud-prevention logic, and secure information handling.
 
 ---
 
-## 🎓 Current Learning
-- Systems Analysis & Development (IFES)
-- Cybersecurity fundamentals: threat modeling, secure coding, data protection
-- Applied NLP for Trust & Safety operations
+### 🧪 Featured Lab & Projects
+* **[CTeCL — Tech Lab for Linguists](https://github.io/ctecl/):** Open-source laboratory bridging structural linguistics and computer science (`NLP Sentiment Analysis`, `Electoral Misinformation Detector`, `Data Pipelines`).
+* **[Linguistic Phishing Analyser](https://github.io/linguistic-phishing-analyser/):** Privacy-first, 100% client-side tool that detects social engineering and manipulation patterns in text.
 
 ---
 
-## 📬 Contact
-Open to research collaborations and roles in **AI safety, data integrity, and multilingual NLP evaluation**.
+### 🛠️ Core Stack & Languages
 
-→ Reach out via **LinkedIn DM** for verified inquiries.
+| Area | Tools & Competencies |
+| :--- | :--- |
+| **Programming & Querying** | Python (`pandas`, `Regex`, NLP pipelines), SQL, C (foundations), JavaScript |
+| **Data & Auditing** | Data cleaning, anomaly flagging, BI dashboards (Power BI), corpus annotation |
+| **Linguistics & Security** | Structural linguistics, TESOL pedagogy, fraud-prevention logic, threat modeling |
+| **Natural Languages** | Portuguese (Native), English (Fluent / TESOL), Spanish (Fluent), Mandarin Chinese (Introductory) |
+
+---
+
+### 🎓 Education & Current Learning
+* **Systems Analysis & Development (ADS)** — Instituto Federal do Espírito Santo (IFES)
+* **Background in Letters & TESOL** — Applied pragmatics, discourse analysis, and pedagogical rubric design
+* **Current Focus:** Applied NLP for Trust & Safety, low-level programming in C, and cross-lingual LLM evaluation
+
+---
+
+### 📬 Contact
+Open to **2027 Trainee / Junior roles** and research collaborations in **NLP, AI Evaluation, Data Integrity, and Trust & Safety**.
+
+→ Reach out via [LinkedIn DM](https://linkedin.com) for verified inquiries.
